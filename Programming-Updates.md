@@ -1,4 +1,5 @@
 General programming updates.<br>
+3/4 : milk done. Kinda weird how milk2 was before milk, but idk. Simple greedy algorithm, even I didn't screw it up. <br>
 3/1 : Need to remember to keep my eyes on the ball. Namenum done, was trying to see all the possible names from the given ID, didn't realize that I could just do it the other way around. <br>
 2/26 and 2/27 : wow isn't it convenient that there are two palindrome/number base related problems in one section? isn't it nice how you can write functions? <br>
 2/24/2022 : transform done, too painful to be shared. Learned that i should try find simpler solutions.
