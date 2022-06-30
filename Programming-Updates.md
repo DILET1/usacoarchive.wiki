@@ -1,5 +1,6 @@
 General programming updates.<br>
 <br>
+6/30/2022 : did notlast today for real. Again, still simple. Just add the values for each cow, find second highest and if theres a tie, then output. 
 6/30/2022 : whereami done. should have done this yesterday, but i forgor'd the password. simple enough, just a thorough sort then search using a set, and seeing if a subset of a string was unique. <br>
 <br>
 6/23/2022 : cowqueue done. Pretty simple sort-then-count, but back in the groove. Been following usaco.guide, working my way through all sections. Expect another commit in about 1-2 days. <br>
