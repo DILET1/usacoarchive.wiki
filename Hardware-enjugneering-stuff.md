@@ -1,0 +1,38 @@
+I tinker with things a lot, I'll talk about them on this page. <br>
+<br>
+6/30/22 : Recently bought 3 R9 390s and a R9 390X from a miner. Cards were de-shrouded and de-fanned. One of the 390s never arrived (theft?) and another worked briefly, saw the windows login screen, then it just died. Currently gives off a B2 error code (stuck on initialization). So I told the seller and he refunded me for one of them and sent two more, just because, so now I have 4 390s and that 390x. They're in pretty filthy condition so I had some "fun" cleaning them. All of them are XFX Dual Dissipation models. Just recieved 5 92mm fans from Arctic (their eBay store has some good B-stock deals) and some twist ties. I also bought 4-pin case fan to GPU connectors, but I needed female case to male GPU, but accidentally bought the other way around. I did get a refund though, and I even got to keep them. eBay really shafts over sellers. Now just going to buy the CORRECT connector and mod the first 390 and 390X. We'll see about the other two. I'll also add what I've been doing before this date below. <br>
+<br>
+R9 270Xs:<br>
+<br>
+Bought 2 R9 270X Dual-X's from a seller. Generic listing, all it said was "not working". Stock photos as well. So I bought 2 for $20. One of them worked, but was missing a fan, the other just worked. IDK why they were listed as not working, but I'll take it.
+<br>
+R9 285:<br>
+<br>
+Bought a R9 285 Strix with non-functioning fans. Have yet to receive the replacement fans i ordered. Works aight otherwise.<br> 
+<br>
+R9 290:<br>
+<br>
+At this point you probably realize I have a thing for 28nm AMD cards. I do. This 290 TurboDuo was described as working until the seller updated drivers, then no work. It worked for a bit, then seemingly died, freezing upon driver initialization. I started flashing a bunch of BIOS's until I found one that worked. Now it works fine. for whatever reason it is stuck at PCIE x8 even when it should be X16. There might be an issue on the chip itself. <br>
+<br>
+R9 270X Toxic:
+<br>
+Ah, the card that started my AMD addiction. Bought this in mid-2020, when the GPU apocalypse was starting, for $50. I thought it was high at the time, lmao. The card turned out to be dead, so the seller refunded and I kept it around. Fast forward to 2022, and I try it out for fun. And it just works. WHAT<br>
+<BR>
+My Insane Z68/P67 Motherboard Collection & 2500K Collection<br>
+<br>
+I love the 1155 platform. It was the platform of my first laptop (2310M) and is remembered for it's great performance even years after release, especially when overclocked. So, I got a bunch of boards and 2500Ks for quite cheap. I have 7 2500Ks and about as many boards. The list is: <br>
+P8P67M-Pro<br>
+P8P67 Deluxe<br>
+P8Z68 V-Pro<br>
+Z68XP-UD5 (dead)<br>
+Z68 Extreme7 Gen3<br>
+Z68XP-UD3<br>
+P67 G45 (x2)<br>
+P67A-UD3-B3<br>
+<br>
+Out of the 2500Ks I've tested, one hits 5.0 at 1.392v, one hits 4.7 at that same voltage, and another 4.8 at 1.37. I've yet to test the other 4. <br>
+<br>
+The Z68XP-UD5<br>
+<br>
+I bought this almost 3 years ago. Seller said it wasn't working thanks to a corrupt BIOS. Being a newbie engineer I of course turned it on despite the numerous reports of the BIOS on that particular board corrupting and forcing 1.8v through the CPU, killing the VRM. And that's exactly what it did. 3 power stages got fried, but thankfully the CPU and RAM were saved. It then spent the next 2 years forgotten about, until I remembered I wanted to fix it. I eventually got BIOS chips and the correct replacement power stages, and desoldered and resoldered the BIOS chips. Sadly the power stages are 40-pin packages, so I will have to get hot air to replace them.<br>
+<br>
