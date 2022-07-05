@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+7/05/2022 : finished sleepy today. Ad-hoc problems are pretty fun. Just had to realize that you'll have to move something back if something smaller is behind it, so then I just found the first position in the line where values only increased to the end, then just counted how many before (which will have to be inserted behind that position) and returned that number. Runs in x^2 time. <br>
+<br>
 6/30/2022 : did notlast today for real. Again, still simple. Just add the values for each cow, find second highest and if theres a tie, then output. <br>
 <br>
 6/30/2022 : whereami done. should have done this yesterday, but i forgor'd the password. simple enough, just a thorough sort then search using a set, and seeing if a subset of a string was unique. <br>
