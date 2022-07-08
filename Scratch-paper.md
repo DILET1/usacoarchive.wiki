@@ -1,5 +1,6 @@
 Miscellaneous and useless stuff, generally related to how I suck at math. Peruse at your own digression. <br>
 <br>
+7/8/2022 : more divisibility things <br>
 7/5/2022 : divisibility moment <br>
 also extreme midterm pain pls help :'( <br>
 <br>
