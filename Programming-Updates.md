@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+7/15/2022 : was gone on an involuntary vacation thanks to github literally taking down this repository for "hate speech." When did society get this sensitive? Just got the repository back online with a sanitized name. Honestly pretty angry about all of this. <br>
+<br>
 7/08/2022 : finished breedflip today. Is simple greedy problem. Been doing a lot more AMC of late, but I did read some usaco guide articles and looked at stuff, just haven't had time to actually do things. This one didn't take that long hence why I did it. Maybe will commit later today<br>
 <br>
 7/05/2022 : finished sleepy today. Ad-hoc problems are pretty fun. Just had to realize that you'll have to move something back if something smaller is behind it, so then I just found the first position in the line where values only increased to the end, then just counted how many before (which will have to be inserted behind that position) and returned that number. Runs in x^2 time. <br>
