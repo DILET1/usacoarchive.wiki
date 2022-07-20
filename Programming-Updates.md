@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+7/19/2022 : outofplace done. first new commit in 11 days. Wow was I ever rusty, spent about 1 hour fixing kinks in my implementation. Feels good to be back though. <br>
+<br>
 7/15/2022 : was gone on an involuntary vacation thanks to github literally taking down this repository for "hate speech." When did society get this sensitive? Just got the repository back online with a sanitized name. Honestly pretty angry about all of this. <br>
 <br>
 7/08/2022 : finished breedflip today. Is simple greedy problem. Been doing a lot more AMC of late, but I did read some usaco guide articles and looked at stuff, just haven't had time to actually do things. This one didn't take that long hence why I did it. Maybe will commit later today<br>
