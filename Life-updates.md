@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+7/21/2022 : going to try and try out for my robotics team's drive team, hopefully something comes of that. I've also started investing in silver, have a few pre-1964 coins now. Maybe I'll add a page for that? Also got back into plastic models, bought a F-4 and A-4 1/72 kit. And finally got a HOTAS, the Tflight Hotas X for about $20. Should serve me for a bit. Other than that life is pretty normal, nothing to really say. <br>
+<br>
 7/15/2022 : i got cancelled by github, ayy. Screw whoever deemed "r3t@rd" a form of "hate speech." I will continue using in my everyday vocabulary, and use it as often as possible. If you control words, you control thought. I refuse to let the politically correct crybullies cow me into their ideology.<br>
 <br>
 7/08/2022 : ok so i ended up taking the midterm yesterday because i forgot to take the unit 3 test (unit test before midterm). i got full score on that but i got a 89 on the midterm. wtf. In other news got the SSD in and it do be fast. Link cable not up yet. going to go do a few AMC problems after this and then go cello class. bye<br>
