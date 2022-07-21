@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+7/21/2022 : planting done. Never really understood trees or graphs, but I think I'm getting there now. This problem was basically find "which node has the most children" then adding 2 and returning it. <br>
+<br>
 7/19/2022 : outofplace done. first new commit in 11 days. Wow was I ever rusty, spent about 1 hour fixing kinks in my implementation. Feels good to be back though. <br>
 <br>
 7/15/2022 : was gone on an involuntary vacation thanks to github literally taking down this repository for "hate speech." When did society get this sensitive? Just got the repository back online with a sanitized name. Honestly pretty angry about all of this. <br>
