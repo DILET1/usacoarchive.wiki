@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+7/25/2022 : I went to a waterpark with this one girl and her extended family. It was... interesting. Having grown up in a normal Asian household (1st gen immigrant parents, children are ABC, parents have high expectations, if you know you know) the lack of coldness and tension in the atmosphere was really shocking. It was like colliding with a wall, except instead of experiencing hardness and pain, the wall is actually a cushion. I also learned that I don't really know how to smile or really interact with other people, hence why my primary form of communication is stuff like this github wiki. In other news, my HOTAS and plastic models arrived two days ago, don't have paints yet. HOTAS is wonderful, insane jump in controllability from the Xbox controller. <br>
+<br>
 7/21/2022 : going to try and try out for my robotics team's drive team, hopefully something comes of that. I've also started investing in silver, have a few pre-1964 coins now. Maybe I'll add a page for that? Also got back into plastic models, bought a F-4 and A-4 1/72 kit. And finally got a HOTAS, the Tflight Hotas X for about $20. Should serve me for a bit. Other than that life is pretty normal, nothing to really say. <br>
 <br>
 7/15/2022 : i got cancelled by github, ayy. Screw whoever deemed "r3t@rd" a form of "hate speech." I will continue using in my everyday vocabulary, and use it as often as possible. If you control words, you control thought. I refuse to let the politically correct crybullies cow me into their ideology.<br>
