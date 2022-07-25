@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+7/25/2022 : factory done. More tree stuff, but one-direction pathways. Problem was finding the one node, if it existed, that was only on the receiving end of each edge, and to determine if only one existed. Funny thing is that I forgot to reset the flag for each loop which checked if each number was present in my list of 'sender' nodes, so the program kept thinking that every single number was in the sender list. Even funnier, that unfixed program got test cases 1, 9, and 10 right. It was really funny. <br>
+<br>
 7/21/2022 : planting done. Never really understood trees or graphs, but I think I'm getting there now. This problem was basically find "which node has the most children" then adding 2 and returning it. <br>
 <br>
 7/19/2022 : outofplace done. first new commit in 11 days. Wow was I ever rusty, spent about 1 hour fixing kinks in my implementation. Feels good to be back though. <br>
