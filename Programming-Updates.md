@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+8/20/2022 : year of the cow (Bronze) done. Took me a little too long but to be expected given my monthlong break. I used a set to store the cow names and relative birth year vs. Bessie, it was just a matter of figuring out how to translate relative ages (cow a vs cow b) to absolute (cow a to Bessie). Lack of precision and sloppiness of thought lead to me spending about 90 minutes on what should have taken much less time, effort, and space. But it's more important that I'm back.<br>
+<br>
 7/25/2022 : factory done. More tree stuff, but one-direction pathways. Problem was finding the one node, if it existed, that was only on the receiving end of each edge, and to determine if only one existed. Funny thing is that I forgot to reset the flag for each loop which checked if each number was present in my list of 'sender' nodes, so the program kept thinking that every single number was in the sender list. Even funnier, that unfixed program got test cases 1, 9, and 10 right. It was really funny. <br>
 <br>
 7/21/2022 : planting done. Never really understood trees or graphs, but I think I'm getting there now. This problem was basically find "which node has the most children" then adding 2 and returning it. <br>
