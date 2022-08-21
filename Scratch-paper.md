@@ -1,5 +1,7 @@
 Miscellaneous and useless stuff, generally related to how I suck at math. Peruse at your own digression. <br>
 <br>
+8/20/2022 : CALC FINAL MOMENT <br>
+<br>
 7/8/2022 : more divisibility things <br>
 <br>
 7/5/2022 : divisibility moment <br>
