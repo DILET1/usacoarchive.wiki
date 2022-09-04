@@ -1,6 +1,8 @@
 General programming updates.<br>
 <br>
-9/3/2022 : bcount done. Finally decided to start the usaco.guide silver section. Basically just a straightforward implementation of prefix sums. <br>
+9/3/2022 17:47 PST: div7 done. bcount didn't take too long so I did another one. I added comments this time. This one just needed me to realize that to have an interval you need the start prefix sum mod 7 to equal the end prefix sum mod 7. Rest of it was pretty smooth sailing. <br>
+<br>
+9/3/2022 17:16 PST: bcount done. Finally decided to start the usaco.guide silver section. Basically just a straightforward implementation of prefix sums. <br>
 <br>
 8/21/2022 : citystate done. Decided to strike while the iron was hot and started doing this immediately after studying for calc final. Got it finished in about 50 minutes, most of the time was figuring out how to store and read the data, and how to determine pairings. Ended up using map where the key is a string of 4 chars, first 2 chars are the city, then the state chars, then just using substrings and reversing them to get the complement key, then seeing if they were present in the array and multiplying the times they appeared. <br>
 <br>
