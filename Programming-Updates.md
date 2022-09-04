@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+9/3/2022 : bcount done. Finally decided to start the usaco.guide silver section. Basically just a straightforward implementation of prefix sums. <br>
+<br>
 8/21/2022 : citystate done. Decided to strike while the iron was hot and started doing this immediately after studying for calc final. Got it finished in about 50 minutes, most of the time was figuring out how to store and read the data, and how to determine pairings. Ended up using map where the key is a string of 4 chars, first 2 chars are the city, then the state chars, then just using substrings and reversing them to get the complement key, then seeing if they were present in the array and multiplying the times they appeared. <br>
 <br>
 8/20/2022 : year of the cow (Bronze) done. Took me a little too long but to be expected given my monthlong break. I used a set to store the cow names and relative birth year vs. Bessie, it was just a matter of figuring out how to translate relative ages (cow a vs cow b) to absolute (cow a to Bessie). Lack of precision and sloppiness of thought lead to me spending about 90 minutes on what should have taken much less time, effort, and space. But it's more important that I'm back.<br>
