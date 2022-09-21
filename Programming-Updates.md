@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+9/21/2022 : maxcross done. More prefix sum stuff. Wrote it in about 20 minutes. Again, straightforward, just have the prefix sum and find the subarray with the smallest prefix sum which is then your answer.<br>
+<br>
 9/6/2022 : hps done. Another fairly straight foward application of prefix sums and complete search. I slapped it together during science class so it might be a little inefficient. <br>
 <br>
 9/3/2022 17:47 PST: div7 done. bcount didn't take too long so I did another one. I added comments this time. This one just needed me to realize that to have an interval you need the start prefix sum mod 7 to equal the end prefix sum mod 7. Rest of it was pretty smooth sailing. <br>
