@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+9/26/2022 : stacking "done". the reason i say that is because it does all the cases fine on my machine but fails in the grader. I tried the official solution and no dice. i honestly have no clue what's going on anymore. <br>
+<br> 
 9/21/2022 : maxcross done. More prefix sum stuff. Wrote it in about 20 minutes. Again, straightforward, just have the prefix sum and find the subarray with the smallest prefix sum which is then your answer.<br>
 <br>
 9/6/2022 : hps done. Another fairly straight foward application of prefix sums and complete search. I slapped it together during science class so it might be a little inefficient. <br>
