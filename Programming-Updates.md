@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+10/10/2022 : rental done. Basically a greedy problem, the part i was struggling on is deciding which cows to rent and which to milk, and i realized that if we organize the cows, stores (by price/gallon), and farms, from high to low, it makes things easier, and that if a cow's milking $ is less than renting than we should rent the cow at the end of the list and not the current cow. Other than that, my computer crashed in the middle of it so that was great.<br>
+<br>
 9/26/2022 : stacking "done". the reason i say that is because it does all the cases fine on my machine but fails in the grader. I tried the official solution and no dice. i honestly have no clue what's going on anymore. <br>
 <br> 
 9/21/2022 : maxcross done. More prefix sum stuff. Wrote it in about 20 minutes. Again, straightforward, just have the prefix sum and find the subarray with the smallest prefix sum which is then your answer.<br>
