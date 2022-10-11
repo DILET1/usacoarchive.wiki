@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+10/10/2022 : I got sick at the start of the month and haven't been to school in 10 days. Today was off, but I'll unfortunately have to go back tomorrow. Really don't want to deal with all the missing homework and tests and stuff. Screw the public school system. I'll probably have more to write tomorrow. <br>
+<br>
 9/26/2022 : No life updates because honestly not too much to write about. School is absolutely horrible and demoralizing. Standards-based grading has been introduced into every subject except math, and it's close to impossible to get a perfect grade first time around. Pretty sure they're doing it to force people to redo assignments. Currently have B's in history and english at the same time, which has never happened. It's not like the courses are harder either, it's just the grading is asinine. Teacher-student relations feel more patronizing since they've merged the honors/non-honors classes too. Been running into walls in AMC and calculus. Things aren't looking great. Just came back from an offseason robotics competition, was pretty fun but it sucks even more that I'm back here again. Can't wait for school to end permamently. <br>
 <br>
 8/20/2022 : Another long break, thanks to cramming AMC, panic, and cramming calculus. School started this Thursday, teachers are better than expected. Classmates are tolerable for the most part. Also finished building the A-4 and painting it, the decals were a pain to apply and some fell off. I think overall I did OK but definitely learned a lot from it. Big tired<br>
