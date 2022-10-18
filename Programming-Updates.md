@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+10/17/2022 : mountain done. They don't give back what they take. First had to realize the correlation between the sum and differences of two peaks to see if one blocked the other, then i had to devise how to compare all of them. Ended up having a bool that took in the index of each peak then saw which one had the smallest difference in coordinate, then if those were the same the larger sum. Then just looped through the sorted list of peak indices and tallied up visible peaks. <br>
+<br>
 10/10/2022 : rental done. Basically a greedy problem, the part i was struggling on is deciding which cows to rent and which to milk, and i realized that if we organize the cows, stores (by price/gallon), and farms, from high to low, it makes things easier, and that if a cow's milking $ is less than renting than we should rent the cow at the end of the list and not the current cow. Other than that, my computer crashed in the middle of it so that was great.<br>
 <br>
 9/26/2022 : stacking "done". the reason i say that is because it does all the cases fine on my machine but fails in the grader. I tried the official solution and no dice. i honestly have no clue what's going on anymore. <br>
