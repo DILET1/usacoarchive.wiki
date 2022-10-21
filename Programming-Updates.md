@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+10/21/2022 : combo finished. I just stumbled back on the usaco training site and did it. Basically just cheesed the limits (only 100 numbers max) and used the fact that sets don't store duplicates. <br>
+<br>
 10/20/2022 : contrary to what you (I) might believe, I actually did problems yesterday and the day before that, but I gave up after spending more than 2 hours apiece on triangle and split. This one was easy compared to those, I read the problem during passing period, thought about it a bit in science, went home, and implemented it after dinner. Just had to know how bubble sorted worked, then came up with a coordinate compression scheme to find the largest delta between unsorted and sorted positions, +1 for the final pass of bubble sort of course. It worked first try except test case 4, but then I removed print statements and added comments and spaces and it worked, I guess the print was taking up a lot of resources or something. <br>
 <br>
 10/17/2022 : mountain done. They don't give back what they take. First had to realize the correlation between the sum and differences of two peaks to see if one blocked the other, then i had to devise how to compare all of them. Ended up having a bool that took in the index of each peak then saw which one had the smallest difference in coordinate, then if those were the same the larger sum. Then just looped through the sorted list of peak indices and tallied up visible peaks. <br>
