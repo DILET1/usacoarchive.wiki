@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+10/26/2022 : pairup finished. It was ok, just used a struct, custom sorting, and a two pointers method to traverse the sorted vector, thus achieving the minimum max sum. Had an issue where if both pointers were pointing to the same index, I would subtract the amount of cows twice, putting the loop into an infinite state. I fixed it with an if statement before subtracting the amount of cows of the right pointer. <br>
+<br>
 10/21/2022 : combo finished. I just stumbled back on the usaco training site and did it. Basically just cheesed the limits (only 100 numbers max) and used the fact that sets don't store duplicates. <br>
 <br>
 10/20/2022 : contrary to what you (I) might believe, I actually did problems yesterday and the day before that, but I gave up after spending more than 2 hours apiece on triangle and split. This one was easy compared to those, I read the problem during passing period, thought about it a bit in science, went home, and implemented it after dinner. Just had to know how bubble sorted worked, then came up with a coordinate compression scheme to find the largest delta between unsorted and sorted positions, +1 for the final pass of bubble sort of course. It worked first try except test case 4, but then I removed print statements and added comments and spaces and it worked, I guess the print was taking up a lot of resources or something. <br>
