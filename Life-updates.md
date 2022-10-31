@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+10/30/2022 : AMC in 11 days on 11/10/2022. Big rip, no commits in these next few weeks. <br>
+<br>
 10/20/2022 : I didn't have anything to write on 10/11/2022. I was sad. There was school. :(. Still cramming AMC, still helping teach CAD (did i mention i was doing that?), giant project worth 40% of history/english is due on Halloween, I accidentally failed a math test by not sleeping for 30 hours and forgetting how to add, I forgot to take a Chinese midterm and have an 86 now (from a 100), but now I'm studying every week with a friend of mine. Life as usual, the daily grind wearing away at the brightness and excitement of life. <br>
 <br>  
 10/10/2022 : I got sick at the start of the month and haven't been to school in 10 days. Today was off, but I'll unfortunately have to go back tomorrow. Really don't want to deal with all the missing homework and tests and stuff. Screw the public school system. I'll probably have more to write tomorrow. <br>
