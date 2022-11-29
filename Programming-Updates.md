@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+11/28/2022 : diamond finished. First problem coming back so slight pain in coming up with the algorithm. Implementation wasn't all too bad. Maybe the AMC helped a bit with the thinking process, I dunno about that because I'm not great at either. Anyway, we just sort the array, find the length of the subset starting at each index, then traverse the array backwards, seeing if the subarray starting at the current index or the value for the previous index was larger. <br>
+<br>
 10/26/2022 : pairup finished. It was ok, just used a struct, custom sorting, and a two pointers method to traverse the sorted vector, thus achieving the minimum max sum. Had an issue where if both pointers were pointing to the same index, I would subtract the amount of cows twice, putting the loop into an infinite state. I fixed it with an if statement before subtracting the amount of cows of the right pointer. <br>
 <br>
 10/21/2022 : combo finished. I just stumbled back on the usaco training site and did it. Basically just cheesed the limits (only 100 numbers max) and used the fact that sets don't store duplicates. <br>
