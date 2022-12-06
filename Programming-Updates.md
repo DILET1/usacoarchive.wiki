@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+12/05/2022 : herding finished, it was not bad. Just had to think things through and define the minimum/maximum moves. Then it was pretty simple, just had to account for the edge cases of minimum moves. <br>
+<br>
 11/30/2022 : i decided to go on codeforces. Things happened and I mostly solved 702C. I have no clue why it won't pass case 12, I checked the usaco.guide solution and it's pretty similar, lots of notational differences (at least that's what they seem like to me). Will have to look at how write code fast.<br>
 <br>
 11/28/2022 : diamond finished. First problem coming back so slight pain in coming up with the algorithm. Implementation wasn't all too bad. Maybe the AMC helped a bit with the thinking process, I dunno about that because I'm not great at either. Anyway, we just sort the array, find the length of the subset starting at each index, then traverse the array backwards, seeing if the subarray starting at the current index or the value for the previous index was larger. <br>
