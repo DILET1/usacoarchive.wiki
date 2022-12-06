@@ -1,6 +1,6 @@
 General programming updates.<br>
 <br>
-12/05/2022 : herding finished, it was not bad. Just had to think things through and define the minimum/maximum moves. Then it was pretty simple, just had to account for the edge cases of minimum moves. <br>
+12/05/2022 : herding finished, it was not bad. Just had to think things through and define the minimum/maximum moves. Then it was pretty simple, just had to account for the edge cases of minimum moves. I swear every single time I finish I end up saying "pretty simple."<br>
 <br>
 11/30/2022 : i decided to go on codeforces. Things happened and I mostly solved 702C. I have no clue why it won't pass case 12, I checked the usaco.guide solution and it's pretty similar, lots of notational differences (at least that's what they seem like to me). Will have to look at how write code fast.<br>
 <br>
