@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+12/12/2022 : finals week time :crab::crab:. Only thing I'm actually worried about is calculus which I have one unit (sequences/series) left in and exactly one month to finish and take the final. Robotics season is about to begin, and the USACO is this week! I won't do well this time mostly because of not grinding enough. Hopefully by January/February I will have gotten into the groove and covered a few more important topics.<br>
+<br>
 11/28/2022 : AMC went well enough I guess. Got 97.5 on both 10A and B, we'll see if I qualify. Also been grinding my fingers to paste practicing for an honor orchestra, we'll see if that happens. USACO is coming up, not exactly prepared for December but January should be doable. The grind is eternal. <br>
 <br>
 10/30/2022 : AMC in 11 days on 11/10/2022. Big rip, no commits in these next few weeks. <br>
