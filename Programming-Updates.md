@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+12/21/2022 : wow that sucked 球. 很多球. 太多球. #没有女朋友 levels of 球. Did 4 problems with my friend (the one in the readme) and epically failed the USACO thanks to not having gotten to tree graphs. I have finished my solution for the third problem though, idk if it fully works but it seems to do alright. funny ad-hoc problem, it really just took the observation that the limits for N were super low (300) and that if something satisfies the nth range, then it satisfies all the ranges of n-1 except for the first one (excluding the range to itself). That and the fact that the second offset doesn't matter if it is adding the offset or subtracting. I swear this is still the hardest thing I've done. Also had lots of problems with iterators and vectors and stuff because fml. <br>
+<br>
 12/12/2022 : convention2 finished. It's just a straightforward simulation problem. I had a bit of trouble simulating things because I forgot to remove the current cow from the queue until after the new cows were added and the queue sorted by priority, leading to some cows being counted double and others just erased. I left lots of comments so go read those if you want.<br>
 <br>
 12/05/2022 : herding finished, it was not bad. Just had to think things through and define the minimum/maximum moves. Then it was pretty simple, just had to account for the edge cases of minimum moves. I swear every single time I finish I end up saying "pretty simple."<br>
