@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+12/24/2022 : currently in Vegas (it's 3AM), left yesterday. I hate this place. I hate it. There's literally nothing to do but debase yourself physically and mentally. Everywhere you look there's drugs or gambling or strippers or something else. It's that that such a colony of vice could ever exist. I was forced to walk around Vegas for almost six hours doing nothing but entering hotels and taking pictures. Safe to say I absolutely lost it. Anyways I will be heading to Brian Head tomorrow for ski which is a far superior experience than basking in the sights and smells of Vegas. Oh also finals was stupid easy haha get rekt public school system~<br>
+<br>
 12/12/2022 : finals week time :crab::crab:. Only thing I'm actually worried about is calculus which I have one unit (sequences/series) left in and exactly one month to finish and take the final. Robotics season is about to begin, and the USACO is this week! I won't do well this time mostly because of not grinding enough. Hopefully by January/February I will have gotten into the groove and covered a few more important topics.<br>
 <br>
 11/28/2022 : AMC went well enough I guess. Got 97.5 on both 10A and B, we'll see if I qualify. Also been grinding my fingers to paste practicing for an honor orchestra, we'll see if that happens. USACO is coming up, not exactly prepared for December but January should be doable. The grind is eternal. <br>
