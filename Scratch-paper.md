@@ -1,5 +1,8 @@
 Miscellaneous and useless stuff, generally related to how I suck at math. Peruse at your own digression. <br>
 <br>
+1/5/2022 : CALC FINAL II MOMENT AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA<br>
+wait this page exists ahh yes me forgor 🅱️🐟💀💀<br>  
+<br>
 8/20/2022 : CALC FINAL MOMENT <br>
 <br>
 7/8/2022 : more divisibility things <br>
