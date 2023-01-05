@@ -1,6 +1,8 @@
 General programming updates.<br>
 <br>
-121/4/2022 : been kind of in a rut lately, have been trying a few problems but failing epically. MOAR DFS<br>
+1/5/2023 : rip dating error. Still feels like 2022. finished flight routes check on CSES. Pretty big brain using two adjacency lists per city (one to, one from). Also I did indeed realize that if a node is reachable by all nodes w/ bi-directional paths than all nodes can reach each other. Is crabby. <br>
+<br>
+1/4/2023 : been kind of in a rut lately, have been trying a few problems but failing epically. MOAR DFS. Edit 1/5/2022 : this used to say 121/4/2022<br>
 <br>
 12/30/2022 : fenceplanning finished. DFS getting easier, only took me maybe 40 minutes from reading the problem to passing. The plan was to store what group a cow belonged to in an array, then dfs through each cow if its group was unassigned, making a new group, and assigning its children to that group. Then calculate the perimeters of the fences of each group then see the smallest one. Honestly no trouble. However I tried doing problem 1 of the past USACO and gave up on debugging it after 2-3 hours. Maybe sometime in the future.<br>
 <br>
