@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+121/4/2022 : been kind of in a rut lately, have been trying a few problems but failing epically. MOAR DFS<br>
+<br>
 12/30/2022 : fenceplanning finished. DFS getting easier, only took me maybe 40 minutes from reading the problem to passing. The plan was to store what group a cow belonged to in an array, then dfs through each cow if its group was unassigned, making a new group, and assigning its children to that group. Then calculate the perimeters of the fences of each group then see the smallest one. Honestly no trouble. However I tried doing problem 1 of the past USACO and gave up on debugging it after 2-3 hours. Maybe sometime in the future.<br>
 <br>
 12/26/2022 : closing finished. Slowly easing myself into DFS. I also did the introductory problem to DFS on usaco.guide today at around 0400 local time (Cedar City, UT), i guess I'll also upload that. I'll finish the DFS unit and then redo the first problem for this past USACO. Goal is to hopefully get at least one problem fully solved next time. I can't stay in Silver for another season. <br>
