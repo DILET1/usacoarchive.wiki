@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+1/6/2023 : finished birthday party on kattis. funny website doing fun things. I forgot to reset the bool adjacency list so it passed the first test case (where each subcase contains all the edges the previous one does) and failed everything else. 💀💀. Oh well. Learned that a 2d bool array with true/false to denote that edges exist is good for removing edges easily. Maybe a set of pairs would work about as well, but this is pretty cool.<br>
+<br> 
 1/5/2023 : rip dating error. Still feels like 2022. finished flight routes check on CSES. Pretty big brain using two adjacency lists per city (one to, one from). Also I did indeed realize that if a node is reachable by all nodes w/ bi-directional paths than all nodes can reach each other. Is crabby. <br>
 <br>
 1/4/2023 : been kind of in a rut lately, have been trying a few problems but failing epically. MOAR DFS. Edit 1/5/2022 : this used to say 121/4/2022<br>
