@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+1/13/2023 : long time no see. Finished lightson. Basically floodfill but with edgecases to make sure you aren't skipping counting some rooms. What I ended up doing is that for each switch turned on, check if it hasn't been visited and if a neighbor has been visited, then ff it. It works. <br>
+<br>
 1/9/2023 : finished perimeter. I learned that "using namespace std" is bad. fine i'll type std:: before all the std namespace stuff. Got acquainted with floodfill, implementation pretty similar to DFS but for different problems. Very cool. <br>
 <br>
 1/6/2023 : finished birthday party on kattis. funny website doing fun things. I forgot to reset the bool adjacency list so it passed the first test case (where each subcase contains all the edges the previous one does) and failed everything else. 💀💀. Oh well. Learned that a 2d bool array with true/false to denote that edges exist is good for removing edges easily. Maybe a set of pairs would work about as well, but this is pretty cool.<br>
