@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+12/13/2022 : THE PAIN IS OVER WOO!!!! Calc final is over, and I got a 140/150. **plays At Doom's Gate from Doom 4**. Now there be robotics. And the USACO. And the AIME. Feeshy.<br>
+<br>
 12/30/2022 : second day back from Utah. Going to go make the most of my few days of vacation left. Not much going on honestly. Also found out I qualified for AIME twice (🦀) so time to study that. I've got two weeks left for calculus oh god please help why do series exist help goddamnit help. Also robotics season is starting, trying to get more involved. <br>
 <br>
 12/24/2022 : currently in Vegas (it's 3AM), left yesterday. I hate this place. I hate it. There's literally nothing to do but debase yourself physically and mentally. Everywhere you look there's drugs or gambling or strippers or something else. It's sad that that such a colony of vice could ever exist. I was forced to walk around Vegas for almost six hours doing nothing but entering hotels and taking pictures. Safe to say I absolutely lost it. Anyways I will be heading to Brian Head tomorrow for ski which is a far superior experience than basking in the sights and smells of Vegas. Oh also finals was stupid easy haha get rekt public school system<br>
