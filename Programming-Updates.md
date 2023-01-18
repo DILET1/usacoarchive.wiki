@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+1/17/2023 : "what is this commit every four days like casual again?" finished where. Took me about 30 minutes to debug two lines, one where I only added to the color amount when making new colors which is stupid and led to false flagging PCLs as not having only two colors when they did. Also screwed up the if statements in my floodfill because I'm incompetent. The basic idea of generating all the cases and seeing if they're valid honestly did not occur to me for a while. <br>
+<br>
 1/13/2023 : long time no see. Finished lightson. Basically floodfill but with edgecases to make sure you aren't skipping counting some rooms. What I ended up doing is that for each switch turned on, check if it hasn't been visited and if a neighbor has been visited, then ff it. It works. <br>
 <br>
 1/9/2023 : finished perimeter. I learned that "using namespace std" is bad. fine i'll type std:: before all the std namespace stuff. Got acquainted with floodfill, implementation pretty similar to DFS but for different problems. Very cool. <br>
