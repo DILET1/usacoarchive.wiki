@@ -1,6 +1,8 @@
 "school :(" - me, every day <br>
 <br>
-12/13/2022 : THE PAIN IS OVER WOO!!!! Calc final is over, and I got a 140/150. **plays At Doom's Gate from Doom 4**. Now there be robotics. And the USACO. And the AIME. Feeshy.<br>
+1/19/2023 : The final FRQ of the calc course is graded. I submitted on 1/2/2023 and it was graded yesterday, six days after course end. Final grade is a 96. ayyyy. Also fixed the date for 1/13, i wrote it as 12/13/2022 like debil. <br>
+<br>
+1/13/2023 : THE PAIN IS OVER WOO!!!! Calc final is over, and I got a 140/150. **plays At Doom's Gate from Doom 4**. Now there be robotics. And the USACO. And the AIME. Feeshy.<br>
 <br>
 12/30/2022 : second day back from Utah. Going to go make the most of my few days of vacation left. Not much going on honestly. Also found out I qualified for AIME twice (🦀) so time to study that. I've got two weeks left for calculus oh god please help why do series exist help goddamnit help. Also robotics season is starting, trying to get more involved. <br>
 <br>
