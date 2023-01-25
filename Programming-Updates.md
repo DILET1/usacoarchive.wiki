@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+1/24/2023 : The contest draws closer. I spent far too long on ccski because of stuff i forgot to remove when debugging and not resetting my array correctly. Lesson learned, write down what you did to troubleshoot so you can check if you forgot to remove it, and always ensure your arrays are reset properly. Other than that, floodfill with binary search, easy conceptually. <br>
+<br>
 1/19/2023 : "what is this commit every two days like casual again?" finished comfortable cows. I hate this problem. Had no clue you could define functions in functions. Honestly still doesn't make perfect sense, but the basic idea is that you have a queue of cows to process, for each cow you process check if you've already visited, then if not add to the number of cows, check if there are three neighbors. If so, add the non-populated one to the queue. Then once that one's been processed add all four neighbors to the queue. Literal pain.<br>
 <br>
 1/17/2023 : "what is this commit every four days like casual again?" finished where. Took me about 30 minutes to debug two lines, one where I only added to the color amount when making new colors which is stupid and led to false flagging PCLs as not having only two colors when they did. Also screwed up the if statements in my floodfill because I'm incompetent. The basic idea of generating all the cases and seeing if they're valid honestly did not occur to me for a while. <br>
