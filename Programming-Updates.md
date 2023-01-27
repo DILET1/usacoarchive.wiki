@@ -1,6 +1,6 @@
 General programming updates.<br>
 <br>
-1/27/2023 : finished helpcross. multisets are cool. I also redid cowntagion yesterday, will upload later. <br>
+1/27/2023 : finished helpcross. multisets are cool. I also redid cowntagion yesterday, will upload later. Edit : literally in advisement listening to a councilor drone on about college recs lol rip<br>
 <br>
 1/25/2023 : almost finished countcross. Passes 8/10 test cases, 9th TLE's but gives right answer, 10 leads to memory leak i think. Unlucky. <br>
 <br>
