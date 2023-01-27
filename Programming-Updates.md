@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+1/27/2023 : finished helpcross. multisets are cool. I also redid cowntagion yesterday, will upload later. <br>
+<br>
 1/25/2023 : almost finished countcross. Passes 8/10 test cases, 9th TLE's but gives right answer, 10 leads to memory leak i think. Unlucky. <br>
 <br>
 1/24/2023 : The contest draws closer. I spent far too long on ccski because of stuff i forgot to remove when debugging and not resetting my array correctly. Lesson learned, write down what you did to troubleshoot so you can check if you forgot to remove it, and always ensure your arrays are reset properly. Other than that, floodfill with binary search, easy conceptually. <br>
