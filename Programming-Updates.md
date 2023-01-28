@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+1/28/2023 : finished clocktree. going to take the usaco tomorrow, still don't feel ready enough. Good news is I do feel a lot better than a month ago. Maybe I'll solve the tree problem from last time sometime today. Basic trick for this problem was to realize that you essentially have two groups of nodes, alternating groups between parents/children. If the sums of each group (mod 12) are 1 or 0, you have a solution. If it's 0, all points are viable, if 1, only points in the group with the larger sum are viable, otherwise no solution. Just implemented a quick DFS after lots of drawing nodes. <br>
+<br>
 1/27/2023 : finished helpcross. multisets are cool. I also redid cowntagion yesterday, will upload later. Edit : literally in advisement listening to a councilor drone on about college recs lol rip<br>
 <br>
 1/25/2023 : almost finished countcross. Passes 8/10 test cases, 9th TLE's but gives right answer, 10 leads to memory leak i think. Unlucky. <br>
