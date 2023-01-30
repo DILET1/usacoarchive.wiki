@@ -1,6 +1,8 @@
 Miscellaneous and useless stuff, generally related to how I suck at math. Peruse at your own digression. <br>
 <br>
-1/5/2022 : CALC FINAL II MOMENT AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA<br>
+1/30/2023 : lol dating error on 1/5/2023 (said 1/5/2022). Casual 🦀 with a C in history and F in math at the start of the semester lol <br>
+<br>
+1/5/2023 : CALC FINAL II MOMENT AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA<br>
 wait this page exists ahh yes me forgor 🅱️🐟💀💀<br>  
 <br>
 8/20/2022 : CALC FINAL MOMENT <br>
