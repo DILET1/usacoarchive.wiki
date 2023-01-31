@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+1/31/2023 : Already did a program in the morning but no time to upload, I'll do that when I get home. Finished convention here at school. The trick here is redefing the problem into whether or not we can transport all the cows with the # of buses and capacity given a maximum time delta for the cows' arrivals and pickups, then binary searching that time delta until we find the smallest. I did slightly screw up the function, you can read that in the comments of the code.<br>
+<br>
 1/30/2023 : as predicted usaco went horribly. I think I was pretty close for two problems but ultimately did not solve them. Only thing left to do is to pick myself up again and keep grinding. I've got two more months to pull this off. Anyways, finished paintbarn. 2D prefix sums are pretty interesting in terms of time saved. <br>
 <br>
 1/28/2023 2041 PST : finished barntree. Aside from forgor'ing to make my variables ll's and intializing to 0, not that hard. Getting the moves in the right order did take a bit of thinking, but in the end i did a recursive function, if the needed(amt - average) bales for each child was 0, i'd just run the function on that child without creating a move, if it was greater than 1, then I would add a move moving the excess from child to parent AFTER running the function on that child. If it was less than 0, then I would first create a move moving the required amount from parent to child, then use the function on the child. <br>
