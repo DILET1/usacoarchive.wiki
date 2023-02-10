@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+2/9/2023 1803 PST : finished mooroute. I had all the right ideas on the competition but bad implementation. I used recursion and weird stuff to use it and didn't just, oh you know, simulate the thing. Absolutely a lesson on KISS. In terms of strategy it's easy to grasp, just head as right as possible, then head as left as possible. <br>
+<br>
 2/9/2023 : finished twobarns. It took me a bit to grasp the concept of pointer math, but it made sense in the end. Basic idea: create connected components, then iterate through all CC's except the start/end and check the cost to build a path from start to that cc to end. Ended up using lower_bound on a sorted array containing all the barn numbers for each CC, then checking the one below that and that one since those are the values that will have the smallest cost when building roads. <br>
 <br>
 2/8/2023 : I did a few other problems but didn't really have time to write. Anyways, finally finished wormsort. My main problem is not applying concepts like graphs to enough problems, I didn't really suspect that this would be a graph problem for a while. But once you figure out the goal is essentially to find the lowest width that all wormholes(edges) must be for every cow to be in the same connected component as its intended position.<br>
