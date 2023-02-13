@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+2/12/2023 : Finished followingdirections. I didn't have time to read this problem during the contest and that was immensely regrettable. I finished in about an hour, basically just a 2d prefix sum problem. <br>
+<br>
 2/9/2023 1803 PST : finished mooroute. I had all the right ideas on the competition but bad implementation. I used recursion and weird stuff to use it and didn't just, oh you know, simulate the thing. Absolutely a lesson on KISS. In terms of strategy it's easy to grasp, just head as right as possible, then head as left as possible. <br>
 <br>
 2/9/2023 : finished twobarns. It took me a bit to grasp the concept of pointer math, but it made sense in the end. Basic idea: create connected components, then iterate through all CC's except the start/end and check the cost to build a path from start to that cc to end. Ended up using lower_bound on a sorted array containing all the barn numbers for each CC, then checking the one below that and that one since those are the values that will have the smallest cost when building roads. <br>
