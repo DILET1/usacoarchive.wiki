@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+2/17/2023 : finished socdist. Basically just binary search the minimum gap between the cows. Start with placing a cow at the left of the leftmost grassy patch, then fit as many as possible on. Once you can't, find the next grassy patch that is at least the mindist away and start again.'ate me TLE's, 'luv me O(logn)<br>
+<br>
 2/16/2023 : finished berries. I got sick for the past few days, so no commits. Anyways the greedy algo is essentially trying to find the amount of berries that will create enough baskets for both siblings and maximize Bessie's harvest. <br>
 <br>
 2/12/2023 : Finished followingdirections. I didn't have time to read this problem during the contest and that was immensely regrettable. I finished in about an hour, basically just a 2d prefix sum problem. <br>
