@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+2/16/2023 : finished berries. I got sick for the past few days, so no commits. Anyways the greedy algo is essentially trying to find the amount of berries that will create enough baskets for both siblings and maximize Bessie's harvest. <br>
+<br>
 2/12/2023 : Finished followingdirections. I didn't have time to read this problem during the contest and that was immensely regrettable. I finished in about an hour, basically just a 2d prefix sum problem. <br>
 <br>
 2/9/2023 1803 PST : finished mooroute. I had all the right ideas on the competition but bad implementation. I used recursion and weird stuff to use it and didn't just, oh you know, simulate the thing. Absolutely a lesson on KISS. In terms of strategy it's easy to grasp, just head as right as possible, then head as left as possible. <br>
