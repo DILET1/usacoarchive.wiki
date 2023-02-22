@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+2/21/2023 17:08 PST : finished movie festival ii on CSES. Have to remember to use more efficient data structures where possible, was originally going to use a vector but decided on a multiset instead to store the current end times of the members.<br>
+<br>
 2/21/2023 : several things have been started in the meantime, have been in an absolute ditch as of late. BUT I did finish building teams on CSES, bipartite graphs very interesting and not too hard to grasp. aah lookin aah <br>
 <br>
 2/17/2023 : finished socdist. Basically just binary search the minimum gap between the cows. Start with placing a cow at the left of the leftmost grassy patch, then fit as many as possible on. Once you can't, find the next grassy patch that is at least the mindist away and start again.'ate me TLE's, 'luv me O(logn)<br>
