@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+2/23/2023 : please give me ikelos deepsight pls bungo <br>
+<br>
 1/19/2023 : The final FRQ of the calc course is graded. I submitted on 1/2/2023 and it was graded yesterday, six days after course end. Final grade is a 96. ayyyy. Also fixed the date for 1/13, i wrote it as 12/13/2022 like debil. <br>
 <br>
 1/13/2023 : THE PAIN IS OVER WOO!!!! Calc final is over, and I got a 140/150. **plays At Doom's Gate from Doom 4**. Now there be robotics. And the USACO. And the AIME. Feeshy.<br>
