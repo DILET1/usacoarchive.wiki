@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+2/23/2023 : finished sabotage and cowdance. I ditched school today again to grind d2 and usaco. Binary search go reeeeeeee <br>
+<br>
 2/21/2023 17:08 PST : finished movie festival ii on CSES. Have to remember to use more efficient data structures where possible, was originally going to use a vector but decided on a multiset instead to store the current end times of the members.<br>
 <br>
 2/21/2023 : several things have been started in the meantime, have been in an absolute ditch as of late. BUT I did finish building teams on CSES, bipartite graphs very interesting and not too hard to grasp. aah lookin aah <br>
