@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+3/2/2023 : I got hit hard. Very hard. Spent the last few days in an absolute rut, ended up deciding to seek a tutor. Finished subarray sums II on CSES, it's an easy problem but I'm pretty burnt out/rusty so that took me slightly longer than I'd like to admit. <br>
+<br>
 2/23/2023 : finished sabotage and cowdance. I ditched school today again to grind d2 and usaco. Binary search go reeeeeeee <br>
 <br>
 2/21/2023 17:08 PST : finished movie festival ii on CSES. Have to remember to use more efficient data structures where possible, was originally going to use a vector but decided on a multiset instead to store the current end times of the members.<br>
