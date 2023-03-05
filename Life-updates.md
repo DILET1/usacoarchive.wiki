@@ -1,5 +1,7 @@
 "school :(" - me, every day <br>
 <br>
+3/5/2023 : deepsights were successfully acquired ayy. I can rest from grinding D2 a lot now that my season pass is expired. A somewhat more serious update: Calc BC AP test is in 2 months, I haven't been grinding that enough. The USACO tutor got sick in Thailand so that's unfortunately on hold. I also never mentioned how I did on the AIME, I got a 5 which is average. I've ordered The Art Of Problem Solving vol. 2 and will be grinding that too so I can make USAMO. Even if I don't make it next year I'm pretty sure the schools that care will know you're a USAMO qualifier even though it's not on your resume. And more than that, making USAMO would be a pretty clear message that my decline is over. Also been going back to Taekwondo, definitely been feeling better because of it. Overall, the goal for the next few years is to stop acting like a NEET and do something. The end goal for now is to go to UCB and join the ROTC program there. More updates possibly to come.<br>
+<br>
 2/23/2023 : please give me ikelos deepsight pls bungo <br>
 <br>
 1/19/2023 : The final FRQ of the calc course is graded. I submitted on 1/2/2023 and it was graded yesterday, six days after course end. Final grade is a 96. ayyyy. Also fixed the date for 1/13, i wrote it as 12/13/2022 like debil. <br>
