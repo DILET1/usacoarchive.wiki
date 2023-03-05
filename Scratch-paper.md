@@ -1,5 +1,7 @@
 Miscellaneous and useless stuff, generally related to how I suck at math. Peruse at your own digression. <br>
 <br>
+3/5/2023 : the grades are 🅰️ but I'm still the 🅱️🐟💀💀. IDK if this page is still me being bad at math, but I guess I still am. rip lol<br>
+<br>
 1/30/2023 : lol dating error on 1/5/2023 (said 1/5/2022). Casual 🦀 with a C in history and F in math at the start of the semester lol <br>
 dw i got all A's last semester haha<br>
 <br>
