@@ -2,6 +2,7 @@ General programming updates.<br>
 <br>
 3/5/2023 : finished shuffle. I started yesterday but ran into the problem of having multiple cycles. I came up with the idea to store the graph as both a undirected and directed graph, the undirected graph used to find the CC's with DFS, then using the directed graph with Floyd's algorithm to find each cycle. Works nicely, I think it's a pretty elegant solution.
 <br>
+<br>
 3/2/2023 : I got hit hard. Very hard. Spent the last few days in an absolute rut, ended up deciding to seek a tutor. Finished subarray sums II on CSES, it's an easy problem but I'm pretty burnt out/rusty so that took me slightly longer than I'd like to admit. <br>
 <br>
 2/23/2023 : finished sabotage and cowdance. I ditched school today again to grind d2 and usaco. Binary search go reeeeeeee <br>
