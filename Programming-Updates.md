@@ -1,7 +1,8 @@
 General programming updates.<br>
 <br>
-3/5/2023 : finished shuffle. I started yesterday but ran into the problem of having multiple cycles. I came up with the idea to store the graph as both a undirected and directed graph, the undirected graph used to find the CC's with DFS, then using the directed graph with Floyd's algorithm to find each cycle. Works nicely, I think it's a pretty elegant solution.
+3/6/2023 : finished badge on codeforces. I basically just modified the planet cycles solution to reverse DFS proliferate the closest node that's in the cycle for each node instead of the number of nodes in the cycle + nodes removed. I also did do the planet cycles problem on CSES yesterday, forgot to mention.<br>
 <br>
+3/5/2023 : finished shuffle. I started yesterday but ran into the problem of having multiple cycles. I came up with the idea to store the graph as both a undirected and directed graph, the undirected graph used to find the CC's with DFS, then using the directed graph with Floyd's algorithm to find each cycle. Works nicely, I think it's a pretty elegant solution.<br>
 <br>
 3/2/2023 : I got hit hard. Very hard. Spent the last few days in an absolute rut, ended up deciding to seek a tutor. Finished subarray sums II on CSES, it's an easy problem but I'm pretty burnt out/rusty so that took me slightly longer than I'd like to admit. <br>
 <br>
