@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+3/15/2023 : i forgor to write about some commits, rip. Today I spent the entirety of my first 2 periods at school fixing cowlibi. I almost got it during the comp :(. Failure boiled down to some wonkiness with pointers (i set a variable to the value of a pointer, not knowing it wouldn't update), not knowing what the set lower and upper bounds did, and where set.end() points. Just changed the logic a bit once I found out and it works like a charm. Still excessively salty I failed. I'll be doing more of the 2023 February problems in the next few days, including the bronze ones for fun. <br>
+<br>
 3/6/2023 : finished badge on codeforces. I basically just modified the planet cycles solution to reverse DFS proliferate the closest node that's in the cycle for each node instead of the number of nodes in the cycle + nodes removed. I also did do the planet cycles problem on CSES yesterday, forgot to mention.<br>
 <br>
 3/5/2023 : finished shuffle. I started yesterday but ran into the problem of having multiple cycles. I came up with the idea to store the graph as both a undirected and directed graph, the undirected graph used to find the CC's with DFS, then using the directed graph with Floyd's algorithm to find each cycle. Works nicely, I think it's a pretty elegant solution.<br>
