@@ -1,5 +1,7 @@
 General programming updates.<br>
 <br>
+4/20/2023 : haven't written an entry in a bit, but there have been commits. Finished time today, been studying gold topics now since that's the next thing to do. Maybe I haven't gotten mastery of all silver but I've got to move onwards. It'll fill itself in. Problem was ok, essentially boils down to realizing the search space is limited to 1000 days and just running through every possibility and using memoization for constant time updates. <br>
+<br>
 4/10/2023 : finished paintbarn (gold). Funny prefix sums. I ran into some weirdness with attempting to access vectors, changing them to 2d arrays caused a super long runtime. I dunno why but not using namespace std, and copying the header code from the solution on usaco.guide made it so i could assign values to the 2d vector using vector[i] = x, that would previously give me a return code 3221225477. The premise of the problem required a bit of stretching and I've been stuck on it for a while, but the gist of it is: redefining each square of the wall to a 0, -1, or 1 based on the amount it would contribute if it were painted over, then finding the max 2d subarray value for each vertical/horizontal line and then finding the two largest pairs. Fun. <br>
 <br>
 4/6/2023 : finished field day. Not fun. I learned about bit operations in c++, it was a bit weird. <br>
